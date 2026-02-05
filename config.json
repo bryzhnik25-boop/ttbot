@@ -1,0 +1,16 @@
+{
+    "rates": {
+        "operator_hour": 1300,
+        "director_hour": 500,
+        "actor_hour": 300,
+        "pm_video": 300,
+        "script_video": 200,
+        "edit_video": 250,
+        "ad_budget": 100,
+        "extra_costs": 120,
+        "founder_fee": 550,
+        "lidgen_fix": 267.00,
+        "piggy_bank_fix": 53.40
+    },
+    "admins": [8153104162]
+}
